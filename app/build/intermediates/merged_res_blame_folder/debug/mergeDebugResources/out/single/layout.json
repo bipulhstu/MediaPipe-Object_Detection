@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.google.mediapipe.examples.objectdetection.app-mergeDebugResources-45:/layout/fragment_gallery.xml",
+        "source": "com.google.mediapipe.examples.objectdetection.app-main-48:/layout/fragment_gallery.xml"
+    },
+    {
+        "merged": "com.google.mediapipe.examples.objectdetection.app-mergeDebugResources-45:/layout/info_bottom_sheet.xml",
+        "source": "com.google.mediapipe.examples.objectdetection.app-main-48:/layout/info_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.google.mediapipe.examples.objectdetection.app-mergeDebugResources-45:/layout/activity_main.xml",
+        "source": "com.google.mediapipe.examples.objectdetection.app-main-48:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.google.mediapipe.examples.objectdetection.app-mergeDebugResources-45:/layout/dialog_help.xml",
+        "source": "com.google.mediapipe.examples.objectdetection.app-main-48:/layout/dialog_help.xml"
+    },
+    {
+        "merged": "com.google.mediapipe.examples.objectdetection.app-mergeDebugResources-45:/layout/fragment_camera.xml",
+        "source": "com.google.mediapipe.examples.objectdetection.app-main-48:/layout/fragment_camera.xml"
+    }
+]
